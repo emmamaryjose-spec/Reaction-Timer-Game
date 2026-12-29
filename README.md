@@ -112,28 +112,6 @@ The recorded results demonstrate reaction time measurement, early-press detectio
 
 ![Serial Monitor Output](images/serial_output.jpeg)
 
-## How to Run
-
-1. Open `Reaction_Timer_Game.ino` in Arduino IDE.
-2. Connect the microcontroller using a USB cable.
-3. Select the appropriate board and COM port.
-4. Upload the program.
-5. Open the Serial Monitor at 9600 baud.
-6. Wait for the LED to turn ON and press the button as quickly as possible.
-7. Release the button to allow the next round to begin.
-
-## Embedded Systems Concepts Used
-
-- GPIO configuration
-- Digital input and output
-- Internal pull-up resistors
-- Pseudorandom number generation
-- Non-blocking timing
-- Finite state machines
-- Modular programming
-- Serial communication
-- Runtime data storage
-
 ## Limitations
 
 The best score is stored in RAM and is lost when the microcontroller is reset. The program uses immediate button detection to avoid introducing a fixed debounce delay into reaction time measurements. Brief electrical noise may still cause false detections.
