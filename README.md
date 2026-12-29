@@ -77,15 +77,15 @@ The state machine prevents multiple scores from being recorded during a single b
 
 ### Complete Hardware Setup
 
-![Hardware Setup](images/hardware_setup.jpej)
+![Hardware Setup](images/hardware_setup.jpeg)
 
 ### Circuit Connections
 
-![Circuit Connections](images/circuit_connection.jpej)
+![Circuit Connections](images/circuit_connection.jpeg)
 
 ### LED Activation
 
-![LED Output](images/led_on.jpej)
+![LED Output](images/led_on.jpeg)
 
 ### Circuit Schematic
 
@@ -110,7 +110,7 @@ The recorded results demonstrate reaction time measurement, early-press detectio
 
 ### Serial Monitor Output
 
-![Serial Monitor Output](images/serial_output.jpej)
+![Serial Monitor Output](images/serial_output.jpeg)
 
 ## How to Run
 
